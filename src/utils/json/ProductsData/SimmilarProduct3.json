@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "iQOO Z10x 5G (6GB RAM, 128GB Storage)",
+    "rating": "5.0★",
+    "reviews": 55,
+    "price": "₹13,498",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/c24e06ad0d8c4ea8311dd3d794e70f5f.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 2,
+    "name": "iQOO Z10 5G (8GB RAM, 128GB Storage)",
+    "rating": "4.6★",
+    "reviews": 121,
+    "price": "₹21,998",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/ec92db240e9636204301cbb1afbbdb23.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 3,
+    "name": "realme narzo 70x 5G (6GB RAM, 128GB, Ice Blue)",
+    "rating": "4.4★",
+    "reviews": 432,
+    "price": "₹10,999",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/8d123a6b38a45b73ad42f590acae267a.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 4,
+    "name": "realme narzo 80 Lite 5G (6GB RAM, 128GB, Blue)",
+    "rating": "4.2★",
+    "reviews": 297,
+    "price": "₹11,498",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/4100072983b7b2a12a559df84f305305.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 5,
+    "name": "iQOO Z10 Lite 5G (6GB RAM, 128GB, Graphite)",
+    "rating": "4.1★",
+    "reviews": 189,
+    "price": "₹9,998",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/9c576c165d899502d313da6347662115.webp",
+    "buttonText": "Buy Now"
+  }
+]

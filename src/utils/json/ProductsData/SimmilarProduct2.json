@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15 (128 GB, Black)",
+    "rating": "4.5★",
+    "reviews": 4373,
+    "price": "₹60,900",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/aacfb6fac4fed36b03e2aa1d0d7d6a8b.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 2,
+    "name": "Apple AirPods Pro (2nd Gen, USB‑C)",
+    "rating": "4.5★",
+    "reviews": 5003,
+    "price": "₹16,990",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/e91eeb10721faa817c0b7e7934ab344e.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 3,
+    "name": "MacBook Air (M2, 256 GB, Midnight)",
+    "rating": "4.8★",
+    "reviews": 23000,
+    "price": "₹71,990",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/b5e66407019d343c772cef95b042c78d.webp",
+    "buttonText": "Buy Now"
+  },
+  {
+    "id": 4,
+    "name": "Dell XPS 13 (Intel Core, 13.3‑inch)",
+    "rating": "4.1★",
+    "reviews": 379,
+    "price": "₹182,380",
+    "stockStatus": "In Stock",
+    "image": "https://images.openai.com/thumbnails/daa2989b6c6486bc6d4615123f396533.webp",
+    "buttonText": "Buy Now"
+  }
+]
